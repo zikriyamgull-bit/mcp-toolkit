@@ -1,0 +1,52 @@
+{
+  "name": "mcp-lean",
+  "version": "1.0.0",
+  "description": "Token compression middleware for MCP servers. Reduce tool listing tokens by 70–85% with lazy schema loading and description trimming.",
+  "main": "index.js",
+  "bin": {
+    "mcp-lean": "./index.js"
+  },
+  "scripts": {
+    "benchmark": "node lib/benchmark.js",
+    "test": "node test/lean.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "token-optimization",
+    "llm",
+    "claude",
+    "ai-tools",
+    "middleware",
+    "context-window",
+    "lazy-loading"
+  ],
+  "author": "zikriyamgull-bit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@modelcontextprotocol/sdk": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikriyamgull-bit/mcp-lean"
+  },
+  "homepage": "https://github.com/zikriyamgull-bit/mcp-lean#readme",
+  "bugs": {
+    "url": "https://github.com/zikriyamgull-bit/mcp-lean/issues"
+  }
+}

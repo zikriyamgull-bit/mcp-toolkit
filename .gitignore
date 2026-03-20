@@ -1,0 +1,11 @@
+node_modules/
+packages/*/node_modules/
+packages/*/data/
+packages/*/.env
+packages/*/.env.*
+packages/*/config.local.js
+*.log
+npm-debug.log*
+.DS_Store
+.env
+dist/

@@ -1,0 +1,55 @@
+{
+  "name": "mcp-skill-router",
+  "version": "1.0.0",
+  "description": "MCP server for semantic skill and prompt library search. Route 1,000+ skills through one BM25-powered tool. Zero native dependencies.",
+  "main": "index.js",
+  "bin": {
+    "mcp-skill-router": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/skill-router.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "skills",
+    "prompt-library",
+    "bm25",
+    "search",
+    "llm",
+    "claude",
+    "ai-tools",
+    "prompt-engineering",
+    "rag"
+  ],
+  "author": "zikriyamgull-bit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@modelcontextprotocol/sdk": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikriyamgull-bit/mcp-skill-router"
+  },
+  "homepage": "https://github.com/zikriyamgull-bit/mcp-skill-router#readme",
+  "bugs": {
+    "url": "https://github.com/zikriyamgull-bit/mcp-skill-router/issues"
+  }
+}

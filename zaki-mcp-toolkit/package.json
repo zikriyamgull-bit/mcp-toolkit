@@ -1,0 +1,31 @@
+{
+  "name": "zaki-mcp-toolkit",
+  "version": "1.0.0",
+  "description": "MCP toolkit — token compression, skill routing, and x402 payment middleware",
+  "private": true,
+  "workspaces": [
+    "packages/mcp-lean",
+    "packages/mcp-skill-router",
+    "packages/x402-mcp-middleware"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "test:lean": "node packages/mcp-lean/test/lean.test.js",
+    "test:router": "node packages/mcp-skill-router/test/skill-router.test.js",
+    "test:x402": "node packages/x402-mcp-middleware/test/middleware.test.js",
+    "benchmark": "node packages/benchmark-suite/benchmark.js",
+    "publish:lean": "cd packages/mcp-lean && npm publish --access public",
+    "publish:router": "cd packages/mcp-skill-router && npm publish --access public",
+    "publish:x402": "cd packages/x402-mcp-middleware && npm publish --access public",
+    "publish:all": "npm run publish:lean && npm run publish:router && npm run publish:x402"
+  },
+  "author": "zikriyamgull-bit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikriyamgull-bit/zaki-mcp-toolkit"
+  }
+}

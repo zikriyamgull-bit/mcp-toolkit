@@ -1,0 +1,48 @@
+{
+  "name": "x402-mcp-middleware",
+  "version": "1.0.0",
+  "description": "x402 payment middleware for MCP servers. Gate any MCP tool behind USDC micropayments on Base L2. Includes replay protection and earnings tracker.",
+  "main": "lib/middleware.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/middleware.test.js",
+    "dev": "X402_DEV_MODE=true node server.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "lib/",
+    "server.js",
+    "railway.toml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "x402",
+    "mcp",
+    "payment",
+    "usdc",
+    "base",
+    "micropayment",
+    "model-context-protocol",
+    "ai-agent",
+    "coinbase",
+    "web3",
+    "monetisation"
+  ],
+  "author": "zikriyamgull-bit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zikriyamgull-bit/x402-mcp-middleware"
+  },
+  "homepage": "https://github.com/zikriyamgull-bit/x402-mcp-middleware#readme",
+  "bugs": {
+    "url": "https://github.com/zikriyamgull-bit/x402-mcp-middleware/issues"
+  }
+}
